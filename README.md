@@ -32,7 +32,6 @@ To change the indices shown, edit `INDICES` near the top of the script.
 ## Data and limitations
 
 - Prices and indices are read from the public pages of the [PSX Data Portal](https://dps.psx.com.pk). This is not an official API, so a site redesign can break the widget.
-- Stock chart history comes from Yahoo Finance's unofficial endpoint. Some symbols have none.
 - The KSE100 chart starts almost empty and fills in as the widget records values.
 - iOS decides when widgets refresh, so prices are **not real time**.
 - PSX can be slow or drop connections. In testing, one mobile data connection failed while Wi-Fi worked.
